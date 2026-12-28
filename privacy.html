@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docket – Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="nav"><a href="index.html">Docket</a> · <a href="terms.html">Terms of Service</a> · <strong>Privacy Policy</strong></p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: December 28, 2026</p>
+
+<p>This policy explains what data the Docket Discord bot ("Docket", "the bot", "we") collects, why, how long it is kept and what rights you have. Docket is operated by <mark>[OPERATOR NAME]</mark>, <mark>[CITY, COUNTRY]</mark>, who is the data controller. Contact: <mark>[CONTACT EMAIL]</mark>.</p>
+
+<h2>1. Summary</h2>
+<ul>
+  <li>Docket stores <strong>server settings</strong> and the <strong>calendar links</strong> that server managers connect. It does not store Discord user IDs, usernames or messages.</li>
+  <li>Calendar contents (event titles, descriptions, places) are read to post reminders and are <strong>not saved to disk</strong>.</li>
+  <li>When Docket is removed from a server, that server's data is deleted.</li>
+  <li>We do not sell data, show ads or use data to train AI models.</li>
+</ul>
+
+<h2>2. Data we collect and why</h2>
+<table>
+  <thead><tr><th>Data</th><th>Purpose</th><th>Kept until</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Server data:</strong> server ID, time zone, manager role ID, agenda settings (channel ID, hour, frequency, date of the last post)</td><td>Running the bot with the settings chosen by the server</td><td>The bot is removed from the server</td></tr>
+    <tr><td><strong>Calendar settings:</strong> the calendar or Google Sheet link, the calendar's name, channel ID, role ID to mention, reminder times, keyword filter, custom reminder text, on/off options, number of failed downloads, date it was added</td><td>Downloading the calendar and posting reminders where and how the server asked</td><td>The calendar is disconnected or the bot is removed</td></tr>
+    <tr><td><strong>Reminder log:</strong> the calendar's internal event identifier and start time of reminders already sent</td><td>Never sending the same reminder twice</td><td>2 days after the event</td></tr>
+    <tr><td><strong>Change detection</strong> (only if "announce" is on): event identifier, start time and a one-way fingerprint (hash) of the title, place and time</td><td>Detecting new, moved and cancelled events. The fingerprint cannot be turned back into the title or place.</td><td>The event is removed from the calendar, the calendar is disconnected or the bot is removed</td></tr>
+    <tr><td><strong>Discord events</strong> (only if turned on): IDs of the Discord scheduled events the bot created, with the event identifier, start time and fingerprint</td><td>Keeping the server's Events tab in sync with the calendar</td><td>The event has passed, the option is turned off or the bot is removed</td></tr>
+    <tr><td><strong>Plan status:</strong> whether the server has Premium (manually enabled or through a Discord subscription)</td><td>Giving Premium servers their features</td><td>The subscription ends, or the bot is removed while the server has no Premium</td></tr>
+    <tr><td><strong>Calendar contents:</strong> event titles, times, places and descriptions downloaded from the connected link</td><td>Building reminders, agendas, announcements and Discord events</td><td>Held only in the bot's memory, replaced at every refresh (every 1 to 5 minutes) and cleared when the bot restarts. Never written to disk.</td></tr>
+    <tr><td><strong>Error logs:</strong> calendar numbers, channel IDs and technical error messages. Calendar links are never logged.</td><td>Fixing problems and keeping the bot secure</td><td>Up to 30 days</td></tr>
+  </tbody>
+</table>
+
+<h3>Data we do not store</h3>
+<p>When someone uses a command, Discord sends the bot that person's user ID, roles and permissions. Docket uses them only to check whether the person may run the command, and does not save them. Docket cannot read messages in your server: it does not request access to message content.</p>
+
+<h3>Payments</h3>
+<p>Premium is sold through Discord. Discord processes the payment and keeps the payment details. We never see card or billing data. Discord tells the bot which server has an active subscription. We store only that the server is Premium, not who paid.</p>
+
+<h2>3. Content posted in your server</h2>
+<p>Reminders, agendas and announcements are messages posted in your server's channels. Discord events are created in your server's Events tab. Once posted, they are stored by Discord under <a href="https://discord.com/privacy">Discord's Privacy Policy</a>. Server moderators can delete them at any time. Removing a calendar also deletes the upcoming Discord events the bot created for it.</p>
+<p>Calendars can contain personal data, such as names in event titles. The server managers who connect a calendar decide what it contains and must have the right to share it with their server (see the <a href="terms.html">Terms of Service</a>).</p>
+
+<h2>4. Legal basis (EU/UK users)</h2>
+<ul>
+  <li><strong>Providing the service you asked for</strong> (Art. 6(1)(b) GDPR): storing settings and calendar links, posting reminders, providing Premium.</li>
+  <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): error logs, security and abuse prevention.</li>
+</ul>
+
+<h2>5. Who we share data with</h2>
+<ul>
+  <li><strong>Discord</strong>: the platform the bot runs on, and the seller of Premium subscriptions. See <a href="https://discord.com/privacy">Discord's Privacy Policy</a>.</li>
+  <li><strong>Hosting provider</strong>: <mark>[HOSTING PROVIDER]</mark>, <mark>[COUNTRY]</mark>, which runs the server where the bot and its database are stored.</li>
+  <li><strong>Calendar providers</strong> (for example Google, Microsoft, Apple): to download a calendar, the bot connects to the link you provided. The provider sees the bot server's IP address and a technical identifier ("Docket/1.0"). Nothing about you or your server is sent.</li>
+</ul>
+<p>We share nothing else, except when the law requires it. Discord is based in the United States. Data you send through Discord is handled under Discord's own policy and safeguards.</p>
+
+<h2>6. Security</h2>
+<p>The database is readable only by the bot's own system account. Calendar links are never shown in messages or logs. Downloads use only encrypted connections (HTTPS). No system is perfectly secure. If a breach affects your data, we will act as the law requires, including informing the authorities and affected users when necessary.</p>
+
+<h2>7. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR), you have the right to access, correct or delete your data, to restrict or object to its use, and to receive it in a portable format. To use these rights, write to <mark>[CONTACT EMAIL]</mark>. Include the server ID if your request is about a server. We answer within 30 days. Because the bot stores almost nothing about individual people, most requests are about server data. Only the server's managers can ask about that, to protect the server.</p>
+<p>A server can delete its data at any time: disconnect the calendars with <code>/calendar disconnect</code>, or remove Docket from the server.</p>
+<p>In the EU you can also complain to your local data protection authority. In Italy this is the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+<h2>8. Children</h2>
+<p>Docket is meant for people who meet Discord's minimum age in their country. We do not knowingly collect data about children below that age.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, we will update the date at the top. For important changes, we will also give notice, for example on our support server.</p>
+
+<h2>10. Contact</h2>
+<p><mark>[OPERATOR NAME]</mark> · <mark>[CONTACT EMAIL]</mark></p>
+</main>
+</body>
+</html>
